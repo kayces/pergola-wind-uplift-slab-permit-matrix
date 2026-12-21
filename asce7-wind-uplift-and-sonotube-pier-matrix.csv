@@ -1,0 +1,17 @@
+footprint_id,footprint_label,area_sqft,post_count,tributary_sqft_per_post,climate_zone,design_wind_mph,design_snow_psf,frost_depth_in,closed_louver_uplift_lbs_per_post,open_90deg_louver_uplift_lbs_per_post,unreinforced_4in_patio_slab_verdict,recommended_sonotube_pier_spec,quikrete_80lb_bags_total
+10x10,10×10 ft (100 sq.ft),100,4,25,mild,75,10,12,252,71,Epoxy >=6-8 in from edge ONLY,4x 12 in x 24 in (#4 Rebar),12
+10x10,10×10 ft (100 sq.ft),100,4,25,coastal,115,10,12,612,171,FAIL (Core-Drill Frost/Uplift Sonotube Piers),4x 12 in x 24 in (#4 Rebar),12
+10x10,10×10 ft (100 sq.ft),100,4,25,hurricane,145,5,12,936,262,FAIL (Core-Drill Frost/Uplift Sonotube Piers),4x 16 in x 24 in (#4 Rebar),21
+10x10,10×10 ft (100 sq.ft),100,4,25,snow_north,90,35,42,396,111,FAIL (Core-Drill Frost/Uplift Sonotube Piers),4x 16 in x 42 in (#4 Rebar),36
+10x12,10×12 ft (120 sq.ft — Strict Exempt Cap),120,4,30,mild,75,10,12,302,85,Epoxy >=6-8 in from edge ONLY,4x 12 in x 24 in (#4 Rebar),12
+10x12,10×12 ft (120 sq.ft — Strict Exempt Cap),120,4,30,coastal,115,10,12,734,206,FAIL (Core-Drill Frost/Uplift Sonotube Piers),4x 12 in x 24 in (#4 Rebar),12
+10x12,10×12 ft (120 sq.ft — Strict Exempt Cap),120,4,30,hurricane,145,5,12,1123,314,FAIL (Core-Drill Frost/Uplift Sonotube Piers),4x 16 in x 24 in (#4 Rebar),21
+10x12,10×12 ft (120 sq.ft — Strict Exempt Cap),120,4,30,snow_north,90,35,42,475,133,FAIL (Core-Drill Frost/Uplift Sonotube Piers),4x 16 in x 42 in (#4 Rebar),36
+12x16,12×16 ft (192 sq.ft — 200 sq.ft Sweet Spot),192,4,48,mild,75,10,12,484,136,Epoxy >=6-8 in from edge ONLY,4x 12 in x 24 in (#4 Rebar),12
+12x16,12×16 ft (192 sq.ft — 200 sq.ft Sweet Spot),192,4,48,coastal,115,10,12,1175,329,FAIL (Core-Drill Frost/Uplift Sonotube Piers),4x 12 in x 24 in (#4 Rebar),12
+12x16,12×16 ft (192 sq.ft — 200 sq.ft Sweet Spot),192,4,48,hurricane,145,5,12,1797,503,FAIL (Core-Drill Frost/Uplift Sonotube Piers),4x 16 in x 24 in (#4 Rebar),21
+12x16,12×16 ft (192 sq.ft — 200 sq.ft Sweet Spot),192,4,48,snow_north,90,35,42,760,213,FAIL (Core-Drill Frost/Uplift Sonotube Piers),4x 16 in x 42 in (#4 Rebar),36
+12x20,12×20 ft (240 sq.ft — Triggers Permit),240,6,40,mild,75,10,12,403,113,Epoxy >=6-8 in from edge ONLY,6x 12 in x 24 in (#4 Rebar),18
+12x20,12×20 ft (240 sq.ft — Triggers Permit),240,6,40,coastal,115,10,12,979,274,FAIL (Core-Drill Frost/Uplift Sonotube Piers),6x 12 in x 24 in (#4 Rebar),18
+12x20,12×20 ft (240 sq.ft — Triggers Permit),240,6,40,hurricane,145,5,12,1498,419,FAIL (Core-Drill Frost/Uplift Sonotube Piers),6x 16 in x 24 in (#4 Rebar),31
+12x20,12×20 ft (240 sq.ft — Triggers Permit),240,6,40,snow_north,90,35,42,634,178,FAIL (Core-Drill Frost/Uplift Sonotube Piers),6x 16 in x 42 in (#4 Rebar),54
