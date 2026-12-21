@@ -1,11 +1,13 @@
 {
   "updated": "2026-12-22",
-  "governing_standards": "ASCE/SEI 7 Wind Uplift & Ground Snow Loads, ACI 318 Concrete Anchor Breakout (ICC-ES ESR-2713 / ESR-4057), and 2021/2024 International Residential Code (IRC Section R105.2 Detached Accessory Structures)",
+  "governing_standards": "US ASCE/SEI 7 + ACI 318 + IRC Section R105.2, France Eurocode 1 (NF EN 1991-1-4) + Code de l'urbanisme DP Cerfa 13703 (5-20 m2), and Germany DIN EN 1991-1-3/1-4 Schneelastzone 1-3 + 6 Bundeslaender LBO (30-40 m2 Verfahrensfrei)",
   "footprint_count": 4,
   "climate_zone_count": 4,
   "uplift_scenario_count": 16,
   "hardware_and_trap_count": 17,
   "homepage": "https://pergola-load.web-tools-box.com/",
+  "france_hub": "https://pergola-load.web-tools-box.com/fr/",
+  "germany_hub": "https://pergola-load.web-tools-box.com/de/",
   "hoa_and_footing_packet_url": "https://pergola-load.web-tools-box.com/pricing/",
   "asce7_uplift_and_sonotube_matrix": [
     {

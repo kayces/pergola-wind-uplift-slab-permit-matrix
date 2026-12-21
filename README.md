@@ -2,20 +2,23 @@
 
 Open structural-planning and hardware dataset covering **per-post `ASCE 7` wind-uplift forces (`lbs/post` closed vs. 90° open louvers)**, **`ACI 318` 3.5"–4" unreinforced patio slab edge-breakout prevention vs. frost-line (`12"–48"`) reinforced `Sonotube` concrete pier footings**, **`IRC Section R105.2` `120 sq.ft` vs. `200 sq.ft` detached permit-exemption rules (`10×12` & `12×16 = 192 sq.ft` sweet spots vs. `12×20` & house-attached ledgers)**, and **17 audited aluminum louvered pergolas, hardtop gazebos, 316 stainless anchoring BOMs, and structural failure traps**.
 
-> **Run Your Exact Patio Slab, Frost-Line Pier & HOA/Permit Math Interactively:**
-> - **[PergolaLoadCalc 3-Tab Engineering Workbench (`pergola-load.web-tools-box.com`)](https://pergola-load.web-tools-box.com/)**
-> - [Tab 1: 4-Inch Patio Slab vs. Frost-Line `Sonotube` Pier & `ASCE 7` Wind Uplift Calculator](https://pergola-load.web-tools-box.com/pergola-slab-vs-footing-wind-calculator/)
-> - [Tab 2: `IRC Section R105.2` `120 / 200 sq.ft` Detached Building Permit & Ledger Checker](https://pergola-load.web-tools-box.com/pergola-building-permit-120-200-sqft-checker/)
-> - [Tab 3: Louvered Pergola vs. Hardtop Gazebo Wind (`mph`) & Snow (`psf`) Load Matcher](https://pergola-load.web-tools-box.com/louvered-pergola-vs-hardtop-gazebo-snow-load-matcher/)
-> - [HOA Architectural Review (ARC) & `IRC R105.2` Footing Submittal Packet](https://pergola-load.web-tools-box.com/pricing/)
+> **Run Your Exact Patio Slab, Frost-Line Pier & Permit Math Interactively (EN / FR / DE):**
+> - **[English (`US ASCE 7 / IRC R105.2`)](https://pergola-load.web-tools-box.com/)** · **[Français (`Eurocode 1 / DP Cerfa 13703`)](https://pergola-load.web-tools-box.com/fr/)** · **[Deutsch (`DIN EN 1991 / 6 Bundesländer LBO`)](https://pergola-load.web-tools-box.com/de/)**
+> - [US Tab 1: 4-Inch Patio Slab vs. Frost-Line `Sonotube` Pier & `ASCE 7` Wind Uplift Calculator](https://pergola-load.web-tools-box.com/pergola-slab-vs-footing-wind-calculator/)
+> - [US Tab 2: `IRC Section R105.2` `120 / 200 sq.ft` Detached Building Permit & Ledger Checker](https://pergola-load.web-tools-box.com/pergola-building-permit-120-200-sqft-checker/)
+> - [US Tab 3: Louvered Pergola vs. Hardtop Gazebo Wind (`mph`) & Snow (`psf`) Load Matcher](https://pergola-load.web-tools-box.com/louvered-pergola-vs-hardtop-gazebo-snow-load-matcher/)
+> - [HOA ARC & Footing Submittal Packet (`EN`)](https://pergola-load.web-tools-box.com/pricing/) · [Dossier Mairie DP (`FR`)](https://pergola-load.web-tools-box.com/fr/tarifs/) · [LBO Nachbar- & Fundament-Paket (`DE`)](https://pergola-load.web-tools-box.com/de/preise/)
 
 ## Dataset Files
 
 | File | Description |
 |---|---|
-| [`pergola-asce7-slab-permit-matrix.json`](./pergola-asce7-slab-permit-matrix.json) | Complete structured JSON (16 footprint × climate wind-uplift & `Sonotube` bag scenarios, 6 `IRC R105.2` permit rules, and 17 audited pergolas, gazebos, Simpson 316 SS / SET-3G BOMs & structural traps) |
-| [`asce7-wind-uplift-and-sonotube-pier-matrix.csv`](./asce7-wind-uplift-and-sonotube-pier-matrix.csv) | 16-row engineering table calculating tributary area, closed-roof vs. 90°-open louver uplift (`lbs/post`), 4-inch slab safety, pier diameter × frost depth, and 80 lb concrete bag counts |
-| [`audited-pergolas-gazebos-and-anchoring-bom.csv`](./audited-pergolas-gazebos-and-anchoring-bom.csv) | 17 audited kits (`Hansø Horizon 165 mph`, `Hansø Pro+ 120 mph`, `Mirador 111DA 102 mph`, `Mirador 111S`, `PURPLE LEAF`, `Sunjoy Cedar`, `VEVOR`), `Simpson Titen HD / SET-3G / Sonotube` BOMs & red-light traps |
+| [`pergola-asce7-slab-permit-matrix.json`](./pergola-asce7-slab-permit-matrix.json) | Complete US structured JSON (16 footprint × climate wind-uplift & `Sonotube` bag scenarios, 6 `IRC R105.2` permit rules, and 17 audited pergolas, gazebos, Simpson 316 SS / SET-3G BOMs & structural traps) |
+| [`eu-fr-de-eurocode-din-lbo-matrix.json`](./eu-fr-de-eurocode-din-lbo-matrix.json) | Complete European structured JSON: France `Eurocode 1` (4 wind zones × 5 footprints + `DP Cerfa 13703 5–20 m²`) + Germany `DIN EN 1991 Schneelastzone 1–3` & `6 Bundesländer LBO 30–40 m²` + 10 FR/DE audited pergolas |
+| [`asce7-wind-uplift-and-sonotube-pier-matrix.csv`](./asce7-wind-uplift-and-sonotube-pier-matrix.csv) | 16-row US engineering table calculating tributary area, closed-roof vs. 90°-open louver uplift (`lbs/post`), 4-inch slab safety, pier diameter × frost depth, and 80 lb concrete bag counts |
+| [`fr-eurocode1-dp-cerfa-13703-matrix.csv`](./fr-eurocode1-dp-cerfa-13703-matrix.csv) | 20-row France `Eurocode 1` uplift (`daN/post`), frost depth (`hors-gel`) & `DP Cerfa 13703` (`5–20 m²`) vs. `Permis de construire` table |
+| [`de-din1991-lbo-6-states-matrix.csv`](./de-din1991-lbo-6-states-matrix.csv) | Germany 6-state `Landesbauordnung (LBO)` `Verfahrensfrei` (`30–40 m²`), depth cap & `Abstandsfläche` (2.5–3.0 m) statutory table |
+| [`audited-pergolas-gazebos-and-anchoring-bom.csv`](./audited-pergolas-gazebos-and-anchoring-bom.csv) / [`eu-fr-de-bioclimatic-pergolas.csv`](./eu-fr-de-bioclimatic-pergolas.csv) | 17 US kits/BOMs (`Hansø`, `Mirador`, `PURPLE LEAF`, `Sunjoy`, `VEVOR`, `Simpson SET-3G`) + 10 FR/DE kits (`PERGOLUX Sundream/Skydance/Pergola S3`, `PURPLE LEAF 3×4 m`) |
 | [`irc-r105-2-permit-exemption-matrix.csv`](./irc-r105-2-permit-exemption-matrix.csv) | Freestanding vs. wall-ledger × `10×10 / 10×12 / 12×16 / 12×20` × hardwired 120V electrical permit trigger matrix |
 
 ## Three Backyard Pergola Disasters Exposed in This Dataset
@@ -72,6 +75,47 @@ Head-to-head comparisons: [Hansø Horizon (`165 mph`) vs. Mirador 111DA (`102 mp
 | [4" Patio Slab Edge Crack Trap](https://pergola-load.web-tools-box.com/4-inch-patio-slab-edge-crack-trap/) | `TRAP-4IN-SLAB-EDGE` | `RED` RED ALERT · Concrete Cone Breakout & Tip-Over | $3,500+ Damage Risk | ACI 318 Concrete Breakout Failure · ASCE 7 Uplift Overload |
 | [50 mph Gazebo Collapse Trap](https://pergola-load.web-tools-box.com/50-mph-budget-gazebo-hurricane-collapse-trap/) | `TRAP-50MPH-COLLAPSE` | `RED` RED ALERT · 50 mph/8 psf Structural Collapse | Total Loss Risk | ASCE 7 Wind Speed Exceedance · Wet Snow Overload |
 | [Attached Ledger Permit Trap](https://pergola-load.web-tools-box.com/attached-pergola-ledger-unpermitted-fine-trap/) | `TRAP-ATTACHED-LEDGER` | `RED` RED ALERT · Destroys IRC R105.2 Exemption | $1,500–$4,000 Fine Risk | IRC Section R105.2 (Must Be DETACHED) · Structural Flashing & Shear Hazard |
+
+## 5. France — `Eurocode 1` Wind Uplift & `DP Cerfa 13703 (5–20 m²)` Matrix (`/fr/`)
+
+Interactive French tools & guides: [Calculateur Vent, Dalle 10 cm & Plots Béton](https://pergola-load.web-tools-box.com/fr/calculateur-vent-dalle-plots-beton/) · [Vérificateur `DP Cerfa 13703` (5–20 m²)](https://pergola-load.web-tools-box.com/fr/declaration-prealable-pergola-5-20-m2/) · [Comparateur Pergola Bioclimatique Neige/Vent](https://pergola-load.web-tools-box.com/fr/comparateur-pergola-bioclimatique-neige-vent/) · [Guide Eurocode 1 Mistral & Scellement Chimique](https://pergola-load.web-tools-box.com/fr/eurocode-1-vent-mistral-scellement-chimique-guide/) · [Guide DP Cerfa 13703 & Taxe d'Aménagement](https://pergola-load.web-tools-box.com/fr/code-urbanisme-dp-cerfa-13703-taxe-amenagement-guide/) · [`PERGOLUX Sundream` vs `Skydance` (`FR`)](https://pergola-load.web-tools-box.com/fr/pergolux-sundream-vs-skydance/) · [`PERGOLUX` vs `PURPLE LEAF` (`FR`)](https://pergola-load.web-tools-box.com/fr/pergolux-vs-purple-leaf-france/)
+
+Sample `3 × 4 m (12 m² · 4 Posts)` across France's 4 Eurocode 1 wind zones:
+
+| Eurocode 1 Wind Zone | Snow Load | Frost Depth (`Hors-Gel`) | Closed-Roof Uplift | `Code de l'urbanisme` Permit Rule |
+|---|---|---|---|---|
+| **ZONE1** (`vb,0=22 m/s` / 100 km/h) | 65 kg/m² | 60 cm | **~125 daN/post** | DP Cerfa 13703 (5-20 m2) — 1 Month Mairie Review |
+| **ZONE2** (`vb,0=24 m/s` / 112 km/h) | 85 kg/m² | 60 cm | **~156 daN/post** | DP Cerfa 13703 (5-20 m2) — 1 Month Mairie Review |
+| **ZONE3** (`vb,0=26 m/s` / 130 km/h) | 65 kg/m² | 50 cm | **~203 daN/post** | DP Cerfa 13703 (5-20 m2) — 1 Month Mairie Review |
+| **ZONE4** (`vb,0=28 m/s` / 150 km/h) | 160 kg/m² | 80 cm | **~255 daN/post** | DP Cerfa 13703 (5-20 m2) — 1 Month Mairie Review |
+
+## 6. Germany — `DIN EN 1991 Schneelastzone 1–3` & `6 Bundesländer LBO 30 m²` (`/de/`)
+
+Interactive German tools & guides: [Schneelast-, Windlast- & 80-cm-Punktfundament-Rechner](https://pergola-load.web-tools-box.com/de/schneelast-windlast-punktfundament-rechner/) · [LBO Baugenehmigungs-Checker (6 Bundesländer)](https://pergola-load.web-tools-box.com/de/terrassendach-baugenehmigung-lbo-checker/) · [Lamellendach Schneelast- & Windzone-Vergleich](https://pergola-load.web-tools-box.com/de/lamellendach-schneelast-windzone-vergleich/) · [Guide DIN EN 1991 & 80 cm Frostfreie Punktfundamente](https://pergola-load.web-tools-box.com/de/din-en-1991-schneelast-punktfundament-80cm-guide/) · [Guide LBO Verfahrensfrei 30 m² & Abstandsfläche](https://pergola-load.web-tools-box.com/de/landesbauordnung-verfahrensfrei-30m2-abstandsflaeche-guide/) · [`PERGOLUX Sundream` vs `Skydance` (`DE`)](https://pergola-load.web-tools-box.com/de/pergolux-sundream-vs-skydance/) · [`PERGOLUX` vs `PURPLE LEAF` (`DE`)](https://pergola-load.web-tools-box.com/de/pergolux-vs-purple-leaf-deutschland/)
+
+| Bundesland & Statute | `Verfahrensfrei` Cap | Max Depth | Min. `Abstandsfläche` | Statutory & Neighbor-Consent Rule |
+|---|---|---|---|---|
+| **Bayern (Art. 57 Abs. 1 Nr. 1 lit. g BayBO)** | **30 m²** | No 3m cap | **3.0 m** | Bis 30 m² verfahrensfrei (frühere 3 m Tiefengrenze gestrichen). Abstandsfläche Art. 6 BayBO (mind. 3 m zur Nachbargrenze) zwingend einhalten! |
+| **Nordrhein-Westfalen (§ 62 Abs. 1 Nr. 1 lit. g BauO NRW)** | **30 m²** | 4.5 m | **3.0 m** | Bis 30 m² Fläche UND bis 4,50 m Tiefe verfahrensfrei. Mindestabstand zur Nachbargrenze i. d. R. 3 m. |
+| **Baden-Württemberg (Anhang § 50 Abs. 1 LBO BW)** | **30 m²** | No 3m cap | **2.5 m** | Im Innenbereich bis 30 m² Grundfläche verfahrensfrei. Abstandsfläche § 5 LBO BW regulär mind. 2,50 m. |
+| **Niedersachsen (Anhang § 60 Abs. 1 NBauO)** | **40 m²** | No 3m cap | **3.0 m** | Großzügig: Bis 40 m² Grundfläche verfahrensfrei, sofern mind. 3 m Abstand zur Nachbargrenze eingehalten werden. |
+| **Hessen (Anlage § 63 Abs. 1 HBO)** | **40 m²** | No 3m cap | **3.0 m** | Bei Gebäudeklassen 1–3 verfahrensfrei, ABER mit Pflicht zur statisch-konstruktiven Prüfung durch eine bauvorlageberechtigte Fachperson! |
+| **Berlin (§ 61 BauO Bln)** | **30 m²** | 3.0 m | **3.0 m** | Im Innenbereich bis 30 m² (Verwaltungspraxis oft bis 3 m Tiefe). Strenge Prüfung von Abstandsflächen, Milieu- & Denkmalschutz! |
+
+### European (`FR` & `DE`) Audited Bioclimatic Pergolas & Slab Traps (10 Entries)
+
+| Market | Model / Structural Trap | Wind Rating | Snow Rating | Typical Price | Verdict |
+|---|---|---|---|---|---|
+| `FR` | [PERGOLUX Sundream S3 (5 290 €+)](https://pergola-load.web-tools-box.com/fr/pergolux-sundream-s3/) | **118 km/h** | **170 kg/m²** | 5 290 € – 8 290 € | `GREEN` N°1 France · Motorisée · Jusqu'à 118 km/h |
+| `FR` | [PERGOLUX Skydance S3 (7 290 €+)](https://pergola-load.web-tools-box.com/fr/pergolux-skydance-s3/) | **160 km/h** | **170 kg/m²** | 7 290 € – 18 790 € | `GREEN` Ultra-Robuste · Mistral/Zone 4 · Poteaux XXL |
+| `FR` | [PERGOLUX Pergola S3 (3 990 €+)](https://pergola-load.web-tools-box.com/fr/pergolux-pergola-s3/) | **110 km/h** | **150 kg/m²** | 3 990 € – 7 990 € | `GREEN` Meilleur Rapport Qualité/Prix PERGOLUX · Zéro Électricité |
+| `FR` | [PURPLE LEAF 3×4 m (~2 100 €)](https://pergola-load.web-tools-box.com/fr/purple-leaf-pergola-bioclimatique-3x4/) | **115 km/h** | **95 kg/m²** | ~1 800 € – 2 600 € | `GREEN` Meilleur Prix Aluminium · Zones 1–2 (< 115 km/h) |
+| `FR` | [Piège Dalle 10 cm & Goujons](https://pergola-load.web-tools-box.com/fr/piege-dalle-beton-10cm-goujons-expansion/) | **70 km/h** | **0 kg/m²** | Risque 4 000 €+ Dégâts | `RED` ALERTE ROUGE · Éclatement Bord de Dalle & Arrachement |
+| `DE` | [PERGOLUX Sundream S3 (ab 2.909 €)](https://pergola-load.web-tools-box.com/de/pergolux-sundream-s3/) | **120 km/h** | **120 kg/m²** | 2.909 € – 4.969 € | `GREEN` DACH Bestseller · Elektrisch · Bis 120 km/h |
+| `DE` | [PERGOLUX Skydance S3 (ab 4.009 €)](https://pergola-load.web-tools-box.com/de/pergolux-skydance-s3/) | **145 km/h** | **160 kg/m²** | 4.009 € – 11.269 € | `GREEN` Sturm- & Schneelast-Flaggschiff · Bis 140+ km/h |
+| `DE` | [PERGOLUX Pergola S3 (ab 2.189 €)](https://pergola-load.web-tools-box.com/de/pergolux-pergola-s3/) | **110 km/h** | **105 kg/m²** | 2.189 € – 4.009 € | `GREEN` Preis-Leistungs-Sieger · Ab 2.189 € · Ohne Elektriker |
+| `DE` | [PURPLE LEAF Voll-Alu (~1.850–2.650 €)](https://pergola-load.web-tools-box.com/de/purple-leaf-lamellendach-3x4/) | **115 km/h** | **90 kg/m²** | ~1.850 € – 2.650 € | `GREEN` Bestes Voll-Alu Budget · Direkt-Shop + Amazon.de |
+| `DE` | [Terrassenplatten & 10-cm-Dübel-Falle](https://pergola-load.web-tools-box.com/de/terrassenplatten-10cm-betonplatte-duibel-falle/) | **65 km/h** | **0 kg/m²** | 4.000 €+ Schadensrisiko | `RED` ROTE WARNUNG · Beton-Ausbruch & Frosthebung |
 
 ## Structural Engineering Disclaimer & License
 
