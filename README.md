@@ -61,8 +61,8 @@ Head-to-head comparisons: [Hansø Horizon (`165 mph`) vs. Mirador 111DA (`102 mp
 | [PURPLE LEAF 12×16 (192 sq.ft · $2,499)](https://pergola-load.web-tools-box.com/purple-leaf-12x16-louvered-pergola/) | `PURPLE LEAF` | **72 mph** | **20.0 psf** | $2,400–$2,900 | `GREEN` Best 192 sq.ft Sweet Spot · Under 200 sq.ft Cap |
 | [PURPLE LEAF 10×12 (120 sq.ft · $1,799)](https://pergola-load.web-tools-box.com/purple-leaf-10x12-louvered-pergola/) | `PURPLE LEAF` | **72 mph** | **20.0 psf** | $1,600–$1,950 | `GREEN` Best Strict 120 sq.ft Permit-Exempt Pick |
 | [PURPLE LEAF Hardtop Gazebo ($1,899)](https://pergola-load.web-tools-box.com/purple-leaf-hardtop-gazebo/) | `PURPLE LEAF` | **50 mph** | **13.0 psf** | $1,700–$2,200 | `YELLOW` Best Steel-Roof Value · 2,500 lb Snow · 50 mph Max Wind |
-| [Sunjoy 12×16 Cedar Gazebo ($1,999)](https://pergola-load.web-tools-box.com/sunjoy-12x16-cedar-hardtop-gazebo/) | `Sunjoy` | **50 mph** | **18.2 psf** | $1,800–$2,300 | `GREEN` Best Cedar Aesthetic · 3,500 lb Snow Load |
-| [Sunjoy 10×12 Cedar (25 psf · $1,449)](https://pergola-load.web-tools-box.com/sunjoy-10x12-cedar-hardtop-gazebo/) | `Sunjoy` | **50 mph** | **25.0 psf** | $1,300–$1,600 | `GREEN` 25 psf Snow · Exact 120 sq.ft Exempt Footprint |
+| [Sunjoy 12×16 Cedar Gazebo ($1,994)](https://pergola-load.web-tools-box.com/sunjoy-12x16-cedar-hardtop-gazebo/) | `Sunjoy` | **50 mph** | **18.2 psf** | $1,717–$1,994 | `GREEN` Best Cedar Hardtop · 3,500 lb Snow Load |
+| [Sunjoy 10×12 Cedar (25 psf · $1,528)](https://pergola-load.web-tools-box.com/sunjoy-10x12-cedar-hardtop-gazebo/) | `Sunjoy` | **50 mph** | **25.0 psf** | $1,337–$1,528 | `GREEN` 25 psf Snow · Exact 120 sq.ft Exempt Footprint |
 | [VEVOR 10×12 Gazebo ($999 · Light Snow)](https://pergola-load.web-tools-box.com/vevor-10x12-hardtop-gazebo/) | `VEVOR` | **45 mph** | **8.0 psf** | $900–$1,200 | `YELLOW` Budget Sub-$1,200 · Light Snow Only (6–8.2 psf) |
 
 ## 4. Concrete Anchoring BOM (`316 SS` / `SET-3G` / `Sonotube`) & Red-Light Traps (6 Items)
@@ -121,4 +121,4 @@ Interactive German tools & guides: [Schneelast-, Windlast- & 80-cm-Punktfundamen
 
 **Preliminary Planning Notice (`ASCE 7 / ACI 318 / IRC R105.2`):** Wind uplift, snow loads, concrete slab strength, soil bearing capacity, frost depth, and municipal/HOA amendments vary by parcel. All datasets and calculators are preliminary planning aids only and are **not** a stamped Professional Engineer (`PE`) structural drawing. Always call `811` before digging and verify local frost depth, setbacks, and permit requirements with your local Building Department and a licensed structural engineer or contractor.
 
-MIT License. Last synced: `2026-12-22`.
+MIT License. Last synced: `2026-12-25`.
